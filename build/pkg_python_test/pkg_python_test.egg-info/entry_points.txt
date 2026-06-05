@@ -1,0 +1,3 @@
+[console_scripts]
+test_py = pkg_python_test.test_py:main
+

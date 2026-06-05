@@ -1,0 +1,24 @@
+[1.284s] Invoking command in '/home/user/ros2_ws/src/tutorial_topic': PYTHONPATH=/home/user/ros2_ws/build/tutorial_topic/prefix_override:/home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py egg_info --egg-base ../../build/tutorial_topic build --build-base /home/user/ros2_ws/build/tutorial_topic/build install --record /home/user/ros2_ws/build/tutorial_topic/install.log --single-version-externally-managed
+[1.604s] running egg_info
+[1.604s] writing ../../build/tutorial_topic/tutorial_topic.egg-info/PKG-INFO
+[1.607s] writing dependency_links to ../../build/tutorial_topic/tutorial_topic.egg-info/dependency_links.txt
+[1.607s] writing entry points to ../../build/tutorial_topic/tutorial_topic.egg-info/entry_points.txt
+[1.607s] writing requirements to ../../build/tutorial_topic/tutorial_topic.egg-info/requires.txt
+[1.608s] writing top-level names to ../../build/tutorial_topic/tutorial_topic.egg-info/top_level.txt
+[1.609s] reading manifest file '../../build/tutorial_topic/tutorial_topic.egg-info/SOURCES.txt'
+[1.610s] writing manifest file '../../build/tutorial_topic/tutorial_topic.egg-info/SOURCES.txt'
+[1.610s] running build
+[1.611s] running build_py
+[1.611s] running install
+[1.611s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[1.611s]   warnings.warn(
+[1.611s] running install_lib
+[1.613s] running install_data
+[1.614s] running install_egg_info
+[1.616s] removing '/home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages/tutorial_topic-0.0.0-py3.10.egg-info' (and everything under it)
+[1.616s] Copying ../../build/tutorial_topic/tutorial_topic.egg-info to /home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages/tutorial_topic-0.0.0-py3.10.egg-info
+[1.617s] running install_scripts
+[1.648s] Installing helloworld_publisher script to /home/user/ros2_ws/install/tutorial_topic/lib/tutorial_topic
+[1.650s] Installing helloworld_subscriber script to /home/user/ros2_ws/install/tutorial_topic/lib/tutorial_topic
+[1.651s] writing list of installed files to '/home/user/ros2_ws/build/tutorial_topic/install.log'
+[1.698s] Invoked command in '/home/user/ros2_ws/src/tutorial_topic' returned '0': PYTHONPATH=/home/user/ros2_ws/build/tutorial_topic/prefix_override:/home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py egg_info --egg-base ../../build/tutorial_topic build --build-base /home/user/ros2_ws/build/tutorial_topic/build install --record /home/user/ros2_ws/build/tutorial_topic/install.log --single-version-externally-managed

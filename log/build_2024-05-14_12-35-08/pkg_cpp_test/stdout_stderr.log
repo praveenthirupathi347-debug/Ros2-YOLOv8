@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target test_cpp[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/test_cpp.dir/src/test_cpp.cpp.o[0m
+[100%] [32m[1mLinking CXX executable test_cpp[0m
+[100%] Built target test_cpp
+-- Install configuration: ""
+-- Installing: /home/user/ros2_ws/install/pkg_cpp_test/lib/pkg_cpp_test/test_cpp
+-- Set runtime path of "/home/user/ros2_ws/install/pkg_cpp_test/lib/pkg_cpp_test/test_cpp" to ""
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/ament_index/resource_index/package_run_dependencies/pkg_cpp_test
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/ament_index/resource_index/parent_prefix_path/pkg_cpp_test
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/environment/ament_prefix_path.sh
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/environment/path.sh
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/environment/path.dsv
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/local_setup.bash
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/local_setup.sh
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/local_setup.zsh
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/local_setup.dsv
+-- Installing: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/package.dsv
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/ament_index/resource_index/packages/pkg_cpp_test
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/cmake/pkg_cpp_testConfig.cmake
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/cmake/pkg_cpp_testConfig-version.cmake
+-- Up-to-date: /home/user/ros2_ws/install/pkg_cpp_test/share/pkg_cpp_test/package.xml

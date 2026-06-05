@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+../../build/pkg_python_test/pkg_python_test.egg-info/PKG-INFO
+../../build/pkg_python_test/pkg_python_test.egg-info/SOURCES.txt
+../../build/pkg_python_test/pkg_python_test.egg-info/dependency_links.txt
+../../build/pkg_python_test/pkg_python_test.egg-info/entry_points.txt
+../../build/pkg_python_test/pkg_python_test.egg-info/requires.txt
+../../build/pkg_python_test/pkg_python_test.egg-info/top_level.txt
+../../build/pkg_python_test/pkg_python_test.egg-info/zip-safe
+launch/test_py.launch.py
+pkg_python_test/__init__.py
+pkg_python_test/test_py.py
+resource/pkg_python_test
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

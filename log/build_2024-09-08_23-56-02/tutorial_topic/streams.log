@@ -1,0 +1,24 @@
+[5.496s] Invoking command in '/home/user/ros2_ws/build/tutorial_topic': PYTHONPATH=/home/user/ros2_ws/build/tutorial_topic/prefix_override:/home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py develop --editable --build-directory /home/user/ros2_ws/build/tutorial_topic/build --no-deps install_data
+[6.890s] running develop
+[6.890s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[6.891s]   warnings.warn(
+[6.894s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[6.894s]   warnings.warn(
+[7.208s] /usr/lib/python3/dist-packages/pkg_resources/__init__.py:116: PkgResourcesDeprecationWarning: 1.1build1 is an invalid version and will not be supported in a future release
+[7.208s]   warnings.warn(
+[7.892s] running egg_info
+[7.892s] writing tutorial_topic.egg-info/PKG-INFO
+[7.892s] writing dependency_links to tutorial_topic.egg-info/dependency_links.txt
+[7.892s] writing entry points to tutorial_topic.egg-info/entry_points.txt
+[7.892s] writing requirements to tutorial_topic.egg-info/requires.txt
+[7.892s] writing top-level names to tutorial_topic.egg-info/top_level.txt
+[7.892s] reading manifest file 'tutorial_topic.egg-info/SOURCES.txt'
+[7.892s] writing manifest file 'tutorial_topic.egg-info/SOURCES.txt'
+[7.893s] running build_ext
+[7.893s] Creating /home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages/tutorial-topic.egg-link (link to .)
+[7.893s] Installing helloworld_publisher script to /home/user/ros2_ws/install/tutorial_topic/lib/tutorial_topic
+[7.893s] Installing helloworld_subscriber script to /home/user/ros2_ws/install/tutorial_topic/lib/tutorial_topic
+[7.893s] 
+[7.893s] Installed /home/user/ros2_ws/build/tutorial_topic
+[7.893s] running install_data
+[8.001s] Invoked command in '/home/user/ros2_ws/build/tutorial_topic' returned '0': PYTHONPATH=/home/user/ros2_ws/build/tutorial_topic/prefix_override:/home/user/ros2_ws/install/tutorial_topic/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py develop --editable --build-directory /home/user/ros2_ws/build/tutorial_topic/build --no-deps install_data

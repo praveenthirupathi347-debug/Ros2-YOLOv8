@@ -1,0 +1,4 @@
+[console_scripts]
+helloworld_publisher = tutorial_topic.helloworld_publisher:main
+helloworld_subscriber = tutorial_topic.helloworld_subscriber:main
+

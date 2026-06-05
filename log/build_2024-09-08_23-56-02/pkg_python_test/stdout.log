@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing pkg_python_test.egg-info/PKG-INFO
+writing dependency_links to pkg_python_test.egg-info/dependency_links.txt
+writing entry points to pkg_python_test.egg-info/entry_points.txt
+writing requirements to pkg_python_test.egg-info/requires.txt
+writing top-level names to pkg_python_test.egg-info/top_level.txt
+reading manifest file 'pkg_python_test.egg-info/SOURCES.txt'
+writing manifest file 'pkg_python_test.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg-python-test.egg-link (link to .)
+Installing test_py script to /home/user/ros2_ws/install/pkg_python_test/lib/pkg_python_test
+
+Installed /home/user/ros2_ws/build/pkg_python_test
+running install_data

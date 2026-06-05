@@ -1,0 +1,37 @@
+[2.035s] Invoking command in '/home/user/ros2_ws/build/pkg_python_test': PYTHONPATH=/home/user/ros2_ws/build/pkg_python_test/prefix_override:/home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py develop --uninstall --editable --build-directory /home/user/ros2_ws/build/pkg_python_test/build
+[2.366s] running develop
+[2.366s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[2.366s]   warnings.warn(
+[2.367s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[2.367s]   warnings.warn(
+[2.439s] /usr/lib/python3/dist-packages/pkg_resources/__init__.py:116: PkgResourcesDeprecationWarning: 1.1build1 is an invalid version and will not be supported in a future release
+[2.439s]   warnings.warn(
+[2.572s] Removing /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg-python-test.egg-link (link to .)
+[2.603s] Invoked command in '/home/user/ros2_ws/build/pkg_python_test' returned '0': PYTHONPATH=/home/user/ros2_ws/build/pkg_python_test/prefix_override:/home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py develop --uninstall --editable --build-directory /home/user/ros2_ws/build/pkg_python_test/build
+[2.604s] Invoking command in '/home/user/ros2_ws/src/pkg_python_test': PYTHONPATH=/home/user/ros2_ws/build/pkg_python_test/prefix_override:/home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py egg_info --egg-base ../../build/pkg_python_test build --build-base /home/user/ros2_ws/build/pkg_python_test/build install --record /home/user/ros2_ws/build/pkg_python_test/install.log --single-version-externally-managed
+[2.906s] running egg_info
+[2.907s] writing ../../build/pkg_python_test/pkg_python_test.egg-info/PKG-INFO
+[2.907s] writing dependency_links to ../../build/pkg_python_test/pkg_python_test.egg-info/dependency_links.txt
+[2.907s] writing entry points to ../../build/pkg_python_test/pkg_python_test.egg-info/entry_points.txt
+[2.907s] writing requirements to ../../build/pkg_python_test/pkg_python_test.egg-info/requires.txt
+[2.908s] writing top-level names to ../../build/pkg_python_test/pkg_python_test.egg-info/top_level.txt
+[2.909s] reading manifest file '../../build/pkg_python_test/pkg_python_test.egg-info/SOURCES.txt'
+[2.910s] writing manifest file '../../build/pkg_python_test/pkg_python_test.egg-info/SOURCES.txt'
+[2.910s] running build
+[2.911s] running build_py
+[2.911s] running install
+[2.911s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[2.911s]   warnings.warn(
+[2.911s] running install_lib
+[2.912s] creating /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg_python_test
+[2.912s] copying /home/user/ros2_ws/build/pkg_python_test/build/lib/pkg_python_test/test_py.py -> /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg_python_test
+[2.912s] copying /home/user/ros2_ws/build/pkg_python_test/build/lib/pkg_python_test/__init__.py -> /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg_python_test
+[2.913s] byte-compiling /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg_python_test/test_py.py to test_py.cpython-310.pyc
+[2.913s] byte-compiling /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg_python_test/__init__.py to __init__.cpython-310.pyc
+[2.913s] running install_data
+[2.914s] running install_egg_info
+[2.916s] Copying ../../build/pkg_python_test/pkg_python_test.egg-info to /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg_python_test-0.0.0-py3.10.egg-info
+[2.917s] running install_scripts
+[2.941s] Installing test_py script to /home/user/ros2_ws/install/pkg_python_test/lib/pkg_python_test
+[2.941s] writing list of installed files to '/home/user/ros2_ws/build/pkg_python_test/install.log'
+[2.968s] Invoked command in '/home/user/ros2_ws/src/pkg_python_test' returned '0': PYTHONPATH=/home/user/ros2_ws/build/pkg_python_test/prefix_override:/home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py egg_info --egg-base ../../build/pkg_python_test build --build-base /home/user/ros2_ws/build/pkg_python_test/build install --record /home/user/ros2_ws/build/pkg_python_test/install.log --single-version-externally-managed

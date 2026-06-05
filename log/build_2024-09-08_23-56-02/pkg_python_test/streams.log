@@ -1,0 +1,23 @@
+[5.567s] Invoking command in '/home/user/ros2_ws/build/pkg_python_test': PYTHONPATH=/home/user/ros2_ws/build/pkg_python_test/prefix_override:/home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py develop --editable --build-directory /home/user/ros2_ws/build/pkg_python_test/build --no-deps install_data
+[6.969s] running develop
+[6.971s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:158: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.
+[6.971s]   warnings.warn(
+[6.980s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[6.980s]   warnings.warn(
+[7.290s] /usr/lib/python3/dist-packages/pkg_resources/__init__.py:116: PkgResourcesDeprecationWarning: 1.1build1 is an invalid version and will not be supported in a future release
+[7.290s]   warnings.warn(
+[7.876s] running egg_info
+[7.876s] writing pkg_python_test.egg-info/PKG-INFO
+[7.876s] writing dependency_links to pkg_python_test.egg-info/dependency_links.txt
+[7.877s] writing entry points to pkg_python_test.egg-info/entry_points.txt
+[7.877s] writing requirements to pkg_python_test.egg-info/requires.txt
+[7.877s] writing top-level names to pkg_python_test.egg-info/top_level.txt
+[7.880s] reading manifest file 'pkg_python_test.egg-info/SOURCES.txt'
+[7.881s] writing manifest file 'pkg_python_test.egg-info/SOURCES.txt'
+[7.883s] running build_ext
+[7.973s] Creating /home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages/pkg-python-test.egg-link (link to .)
+[7.975s] Installing test_py script to /home/user/ros2_ws/install/pkg_python_test/lib/pkg_python_test
+[7.975s] 
+[7.975s] Installed /home/user/ros2_ws/build/pkg_python_test
+[7.975s] running install_data
+[8.188s] Invoked command in '/home/user/ros2_ws/build/pkg_python_test' returned '0': PYTHONPATH=/home/user/ros2_ws/build/pkg_python_test/prefix_override:/home/user/ros2_ws/install/pkg_python_test/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 setup.py develop --editable --build-directory /home/user/ros2_ws/build/pkg_python_test/build --no-deps install_data
